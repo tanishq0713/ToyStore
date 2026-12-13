@@ -1,0 +1,138 @@
+
+.cart-page {
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+  min-height: 100vh;
+  height: 100%;
+  max-width: 100%;  
+  color: rgb(255, 255, 255);
+   
+  
+}
+
+
+.cart-title {
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+
+.cart-item {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(108, 92, 231, 0.2);
+}
+
+.cart-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(108, 92, 231, 0.4);
+}
+
+
+.cart-item img {
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.cart-item h5 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.cart-item p {
+  color: #bbb;
+}
+
+.cart-item small {
+  color: #a29bfe;
+  font-weight: 600;
+}
+
+
+.qty-btn {
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.qty-btn:hover {
+  background: #6c5ce7;
+}
+
+
+.remove-btn {
+  background: #ff4757;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #e84118;
+}
+
+
+.summary-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(108, 92, 231, 0.4);
+  color: white;
+}
+
+
+.summary-card span {
+  color: #ddd;
+}
+
+
+.summary-total {
+  color: #a29bfe;
+}
+
+
+.checkout-btn {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: linear-gradient(135deg, #2b2d42, #6c5ce7);
+  transform: scale(1.05);
+}
+
+
+.clear-btn {
+  border-radius: 12px;
+  border: 1px solid #ff6b81;
+  color: #ff6b81;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #ff6b81;
+  color: white;
+}
+
+
+.empty-cart {
+  color: white;
+}
+
+.empty-cart a {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  border: none;
+  border-radius: 10px;
+}

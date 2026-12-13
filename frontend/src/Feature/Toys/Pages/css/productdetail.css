@@ -1,0 +1,97 @@
+
+.product-page {
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+  color: white;
+  max-width: 100%;
+  max-height: 100vh;
+  height: 100%;
+  padding: 30px;
+}
+
+
+.product-container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  max-height: 100vh;
+  height: 100%;
+  margin-bottom: 64px;
+    border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 40px rgba(108, 92, 231, 0.4);
+}
+
+
+.product-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(108, 92, 231, 0.5);
+  transition: 0.3s;
+}
+
+.product-image img:hover {
+  transform: scale(1.05);
+}
+
+
+.product-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: antiquewhite;
+}
+
+.product-info .category {
+  color: #bbb;
+  font-size: 1rem;
+}
+
+.product-info .price {
+  color: #a29bfe;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.product-info .desc {
+  margin-top: 15px;
+  color: #ddd;
+}
+
+
+.product-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+
+.back-btn {
+  background: transparent;
+  border: 1px solid #a29bfe;
+  color: #a29bfe;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #a29bfe;
+  color: white;
+}
+
+
+.cart-btn {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cart-btn:hover {
+  background: linear-gradient(135deg, #2b2d42, #6c5ce7);
+  transform: scale(1.05);
+}

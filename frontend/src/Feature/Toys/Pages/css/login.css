@@ -1,0 +1,96 @@
+/* 🌌 BACKGROUND */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+}
+
+/* ✨ CARD */
+.login-card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 40px rgba(108, 92, 231, 0.4);
+  color: white;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* 🌟 TITLE */
+.login-card h2 {
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* 🧾 LABELS */
+.login-card h3 {
+  font-size: 14px;
+  text-align: left;
+  margin-top: 10px;
+  color: #aaa;
+}
+
+/* 🧾 INPUTS */
+.login-card input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.login-card input::placeholder {
+  color: #ccc;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 10px #6c5ce7;
+}
+
+/* 🚀 BUTTON */
+.login-card button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: linear-gradient(135deg, #2b2d42, #6c5ce7);
+  transform: scale(1.05);
+}
+
+/* 🔗 LINK */
+.login-card a {
+  color: #a29bfe;
+  text-decoration: none;
+}
+
+.login-card a:hover {
+  text-decoration: underline;
+}
+
+/* ✨ ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
